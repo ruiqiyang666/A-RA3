@@ -1,0 +1,37 @@
+{
+  "dataset": "facebook",
+  "label": "SNAP Facebook (ego networks)",
+  "source_page": "https://snap.stanford.edu/data/ego-Facebook.html",
+  "source_file": "https://snap.stanford.edu/data/facebook_combined.txt.gz",
+  "archive_bytes": 218576,
+  "archive_sha256": "125e84db872eeba443d270c70315c256b0af43a502fcfe51f50621166ad035d7",
+  "node_ids": "relabelled to 0..n-1 in sorted original-ID order",
+  "nodes": 4039,
+  "unique_friendships": 88234,
+  "average_degree": 43.69101262688784,
+  "density": 0.010819963503439287,
+  "split": "random",
+  "seed": 57,
+  "holdout_fraction_target": 0.2,
+  "visible_friendships": 70588,
+  "heldout_friendships": 17646,
+  "eligible_users_by_visible_degree": {
+    "1": 38,
+    "2-5": 274,
+    "6+": 3331
+  },
+  "pilot_users_by_visible_degree": {
+    "1": 38,
+    "2-5": 100,
+    "6+": 100
+  },
+  "pilot_limit_per_group": 100,
+  "pilot_users_total": 238,
+  "split_file_sha256": {
+    "users.csv": "4eac9b159a261849aa191ffdda8fe3dd73094ad7415f4af5066ba2b3362a797d",
+    "visible_edges.csv": "a92f8162e7b7f151f4ef5fcc9e4fba1175daa3d9b48d56329ab560c6089cbd17",
+    "heldout_edges.csv": "f882e204ce7cbdabff7608a45db56b9986d53e42f95171b2881f741d7f0cbb0f",
+    "eligible_users.csv": "140b31ec33ea4a359dfcb13a27b5de3272d50be27394e0efdddd58c1c78a2163",
+    "pilot_users.csv": "939295206dd3c3aa4d4af28bc64491161a5bea494bf34385fae9142d2b2e59ac"
+  }
+}

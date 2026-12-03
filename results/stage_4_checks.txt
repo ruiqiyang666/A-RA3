@@ -1,0 +1,35 @@
+test_holm_adjustment (test_formal_results.AggregationUnitTests.test_holm_adjustment) ... ok
+test_paired_tests_count_wins_ties_and_losses (test_formal_results.AggregationUnitTests.test_paired_tests_count_wins_ties_and_losses) ... ok
+test_cold_start_summary_recomputes (test_formal_results.ColdStartTests.test_cold_start_summary_recomputes) ... ok
+test_every_target_is_seen_at_every_k_with_the_rest_hidden (test_formal_results.ColdStartTests.test_every_target_is_seen_at_every_k_with_the_rest_hidden) ... ok
+test_aggregates_and_tests_recompute_from_split_summaries (test_formal_results.FormalResultTests.test_aggregates_and_tests_recompute_from_split_summaries) ... ok
+test_every_split_is_distinct_complete_and_tuned_only_on_validation (test_formal_results.FormalResultTests.test_every_split_is_distinct_complete_and_tuned_only_on_validation) ... ok
+test_selected_parameters_are_the_validation_optimum (test_formal_results.ValidationTests.test_selected_parameters_are_the_validation_optimum) ... ok
+test_saved_rankings_and_metrics_match_the_split (test_pilot_outputs.PilotOutputTests.test_saved_rankings_and_metrics_match_the_split) ... ok
+test_all_datasets_load_with_contiguous_ids (test_prepare_data.PreparationTests.test_all_datasets_load_with_contiguous_ids) ... ok
+test_cold_start_keeps_a_full_random_order_of_each_targets_friends (test_prepare_data.PreparationTests.test_cold_start_keeps_a_full_random_order_of_each_targets_friends) ... ok
+test_groups_depend_on_visible_friend_count (test_prepare_data.PreparationTests.test_groups_depend_on_visible_friend_count) ... ok
+test_normalizes_undirected_edges (test_prepare_data.PreparationTests.test_normalizes_undirected_edges) ... ok
+test_sampling_keeps_small_groups_and_caps_large_groups (test_prepare_data.PreparationTests.test_sampling_keeps_small_groups_and_caps_large_groups) ... ok
+test_saved_cold_start_orders_match_the_graph (test_prepare_data.PreparationTests.test_saved_cold_start_orders_match_the_graph) ... ok
+test_saved_facebook_split_matches_the_official_archive (test_prepare_data.PreparationTests.test_saved_facebook_split_matches_the_official_archive) ... ok
+test_saved_pilot_uses_eligible_users_and_no_answers_column (test_prepare_data.PreparationTests.test_saved_pilot_uses_eligible_users_and_no_answers_column) ... ok
+test_split_is_disjoint_complete_and_reproducible (test_prepare_data.PreparationTests.test_split_is_disjoint_complete_and_reproducible) ... ok
+test_metrics_on_a_hand_computed_list (test_run_baseline.MetricTests.test_metrics_on_a_hand_computed_list) ... ok
+test_summary_averages_each_user_equally (test_run_baseline.MetricTests.test_summary_averages_each_user_equally) ... ok
+test_priority_matches_the_original_pure_python_order (test_run_baseline.RankingTests.test_priority_matches_the_original_pure_python_order) ... ok
+test_rankings_are_deterministic_unique_and_skip_friends (test_run_baseline.RankingTests.test_rankings_are_deterministic_unique_and_skip_friends) ... ok
+test_three_hop_reaches_a_candidate_without_common_friends (test_run_baseline.RankingTests.test_three_hop_reaches_a_candidate_without_common_friends) ... ok
+test_top_k_is_lexicographic_and_excludes_known_friends (test_run_baseline.RankingTests.test_top_k_is_lexicographic_and_excludes_known_friends) ... ok
+test_two_hop_candidates_precede_others_for_the_tiebreak_methods (test_run_baseline.RankingTests.test_two_hop_candidates_precede_others_for_the_tiebreak_methods) ... ok
+test_clustering_is_the_average_local_coefficient (test_run_baseline.ScoreTests.test_clustering_is_the_average_local_coefficient) ... ok
+test_combined_scores_follow_their_formulas (test_run_baseline.ScoreTests.test_combined_scores_follow_their_formulas) ... ok
+test_gate_turns_off_the_three_hop_term_for_high_degree_users (test_run_baseline.ScoreTests.test_gate_turns_off_the_three_hop_term_for_high_degree_users) ... ok
+test_ppr_matches_the_closed_form (test_run_baseline.ScoreTests.test_ppr_matches_the_closed_form) ... ok
+test_vectorised_scores_match_brute_force (test_run_baseline.ScoreTests.test_vectorised_scores_match_brute_force) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 12.157s
+
+OK
+Command: python -B -m unittest discover -s tests -v

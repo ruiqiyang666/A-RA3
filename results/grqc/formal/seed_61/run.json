@@ -1,0 +1,40 @@
+{
+  "dataset": "grqc",
+  "cohort": "all",
+  "split_seed": 61,
+  "top_k": 10,
+  "methods": [
+    "common_neighbors",
+    "popularity_tiebreak",
+    "three_hop_tiebreak",
+    "adamic_adar",
+    "resource_allocation",
+    "local_path",
+    "ppr",
+    "ra3_tiebreak",
+    "ra_ra3_fixed",
+    "ra_ra3_degree",
+    "adaptive_ra3"
+  ],
+  "params": {
+    "lp_epsilon": 0.001,
+    "ppr_restart": 0.5,
+    "ppr_iterations": 40,
+    "fixed_lambda": 1.0,
+    "degree_beta": 3.0,
+    "beta": 3.0,
+    "gate_degree": 0
+  },
+  "visible_clustering": 0.5310676900178258,
+  "evaluation_users": 2390,
+  "visible_friendships": 11588,
+  "heldout_friendships": 2896,
+  "source_sha256": "a254442cdf5d684712578b630c2e0d7543518ab154ef2341cabb607572ce7230",
+  "split_file_sha256": {
+    "users.csv": "19e6f7d270b1c2dd97a4d58a1c5d3b429b29cb24082f2025ee72a714a9cae52c",
+    "visible_edges.csv": "87c30ddd8006208c1260fed87339f6b365633fd3e1eaa3191fa69d32a9f10ab0",
+    "heldout_edges.csv": "fef8b46b3d00fd36861de07a41941d0b03774a5c6dd131ad39fe571c75e9b5a1",
+    "eligible_users.csv": "b8defb55387457c24d7636a61f4cee41d975d5390201127c4d8985282c793821",
+    "pilot_users.csv": "fc69d6e41382321f448ca92a1e0629817df2a8e0b887ee0df478cbb616f440bb"
+  }
+}

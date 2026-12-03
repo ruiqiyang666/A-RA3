@@ -1,0 +1,41 @@
+{
+  "dataset": "lastfm",
+  "seed": 54,
+  "targets": 400,
+  "ks": [
+    1,
+    2,
+    3,
+    5,
+    10
+  ],
+  "visible_clustering_by_k": {
+    "1": 0.2411729666900308,
+    "2": 0.23804485421714014,
+    "3": 0.23499846304899089,
+    "5": 0.227878502799469,
+    "10": 0.22493100337014874
+  },
+  "params": {
+    "lp_epsilon": 0.001,
+    "ppr_restart": 0.3,
+    "ppr_iterations": 40,
+    "fixed_lambda": 1.0,
+    "degree_beta": 3.0,
+    "beta": 3.0,
+    "gate_degree": 0
+  },
+  "methods": [
+    "common_neighbors",
+    "popularity_tiebreak",
+    "three_hop_tiebreak",
+    "adamic_adar",
+    "resource_allocation",
+    "local_path",
+    "ppr",
+    "ra3_tiebreak",
+    "ra_ra3_fixed",
+    "ra_ra3_degree",
+    "adaptive_ra3"
+  ]
+}

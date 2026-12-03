@@ -1,0 +1,22 @@
+Command: python -B -m unittest discover -s tests -v
+
+test_paired_deltas_count_wins_ties_and_losses (test_formal_results.FormalResultTests.test_paired_deltas_count_wins_ties_and_losses) ... ok
+test_saved_aggregates_recompute_from_per_split_summaries (test_formal_results.FormalResultTests.test_saved_aggregates_recompute_from_per_split_summaries) ... ok
+test_saved_formal_uses_all_eligible_users_in_ten_distinct_splits (test_formal_results.FormalResultTests.test_saved_formal_uses_all_eligible_users_in_ten_distinct_splits) ... ok
+test_saved_rankings_and_metrics_match_the_split (test_pilot_outputs.PilotOutputTests.test_saved_rankings_and_metrics_match_the_split) ... ok
+test_groups_depend_on_visible_friend_count (test_prepare_data.PreparationTests.test_groups_depend_on_visible_friend_count) ... ok
+test_normalizes_undirected_edges (test_prepare_data.PreparationTests.test_normalizes_undirected_edges) ... ok
+test_sampling_keeps_small_groups_and_caps_large_groups (test_prepare_data.PreparationTests.test_sampling_keeps_small_groups_and_caps_large_groups) ... ok
+test_saved_facebook_split_matches_the_official_archive (test_prepare_data.PreparationTests.test_saved_facebook_split_matches_the_official_archive) ... ok
+test_saved_pilot_uses_eligible_users_and_no_answers_column (test_prepare_data.PreparationTests.test_saved_pilot_uses_eligible_users_and_no_answers_column) ... ok
+test_split_is_disjoint_complete_and_reproducible (test_prepare_data.PreparationTests.test_split_is_disjoint_complete_and_reproducible) ... ok
+test_recall_averages_each_user_equally (test_run_baseline.BaselineTests.test_recall_averages_each_user_equally) ... ok
+test_three_hops_can_reach_a_candidate_without_common_neighbors (test_run_baseline.BaselineTests.test_three_hops_can_reach_a_candidate_without_common_neighbors) ... ok
+test_tiebreakers_use_their_own_rule (test_run_baseline.BaselineTests.test_tiebreakers_use_their_own_rule) ... ok
+test_top10_is_deterministic_and_excludes_known_friends (test_run_baseline.BaselineTests.test_top10_is_deterministic_and_excludes_known_friends) ... ok
+test_two_hop_candidates_precede_zero_common_neighbors (test_run_baseline.BaselineTests.test_two_hop_candidates_precede_zero_common_neighbors) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 1.199s
+
+OK

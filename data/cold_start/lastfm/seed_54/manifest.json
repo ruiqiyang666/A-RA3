@@ -1,0 +1,29 @@
+{
+  "dataset": "lastfm",
+  "label": "SNAP LastFM Asia (social)",
+  "source_page": "https://snap.stanford.edu/data/feather-lastfm-social.html",
+  "source_file": "https://snap.stanford.edu/data/lastfm_asia.zip",
+  "archive_bytes": 6527202,
+  "archive_sha256": "51acb78a923bb223ed6e61be88f91122fb29adca3f07beff7289cafd98601d47",
+  "node_ids": "relabelled to 0..n-1 in sorted original-ID order",
+  "nodes": 7624,
+  "unique_friendships": 27806,
+  "average_degree": 7.2943336831059815,
+  "density": 0.0009568849118596328,
+  "split": "controlled cold start",
+  "seed": 54,
+  "visible_friends_k": [
+    1,
+    2,
+    3,
+    5,
+    10
+  ],
+  "min_true_degree": 15,
+  "qualifying_users": 932,
+  "target_users": 400,
+  "protocol": "For each target and each k, the first k friends in friend_order.csv stay visible, the target's other edges are hidden, and the rest of the graph is unchanged.",
+  "split_file_sha256": {
+    "friend_order.csv": "24e6038c3301069d1229f0a9b3a0c2860815998de845c8332fa0263f89e10398"
+  }
+}

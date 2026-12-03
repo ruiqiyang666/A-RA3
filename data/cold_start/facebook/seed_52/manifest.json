@@ -1,0 +1,29 @@
+{
+  "dataset": "facebook",
+  "label": "SNAP Facebook (ego networks)",
+  "source_page": "https://snap.stanford.edu/data/ego-Facebook.html",
+  "source_file": "https://snap.stanford.edu/data/facebook_combined.txt.gz",
+  "archive_bytes": 218576,
+  "archive_sha256": "125e84db872eeba443d270c70315c256b0af43a502fcfe51f50621166ad035d7",
+  "node_ids": "relabelled to 0..n-1 in sorted original-ID order",
+  "nodes": 4039,
+  "unique_friendships": 88234,
+  "average_degree": 43.69101262688784,
+  "density": 0.010819963503439287,
+  "split": "controlled cold start",
+  "seed": 52,
+  "visible_friends_k": [
+    1,
+    2,
+    3,
+    5,
+    10
+  ],
+  "min_true_degree": 15,
+  "qualifying_users": 2750,
+  "target_users": 400,
+  "protocol": "For each target and each k, the first k friends in friend_order.csv stay visible, the target's other edges are hidden, and the rest of the graph is unchanged.",
+  "split_file_sha256": {
+    "friend_order.csv": "afb8d848189c38979c49518eb74417577b055ea3ce8cec368db863d9af4b7e18"
+  }
+}

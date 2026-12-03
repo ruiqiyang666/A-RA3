@@ -1,0 +1,67 @@
+{
+  "datasets": {
+    "facebook": "SNAP Facebook (ego networks)",
+    "grqc": "SNAP ca-GrQc (co-authorship)",
+    "lastfm": "SNAP LastFM Asia (social)"
+  },
+  "test_seeds": [
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61
+  ],
+  "validation_seed": 42,
+  "holdout_fraction_target": 0.2,
+  "top_k": 10,
+  "methods": [
+    "common_neighbors",
+    "popularity_tiebreak",
+    "three_hop_tiebreak",
+    "adamic_adar",
+    "resource_allocation",
+    "local_path",
+    "ppr",
+    "ra3_tiebreak",
+    "ra_ra3_fixed",
+    "ra_ra3_degree",
+    "adaptive_ra3"
+  ],
+  "proposed": "adaptive_ra3",
+  "params": {
+    "facebook": {
+      "lp_epsilon": 0.001,
+      "ppr_restart": 0.3,
+      "ppr_iterations": 40,
+      "fixed_lambda": 1.0,
+      "degree_beta": 3.0,
+      "beta": 3.0,
+      "gate_degree": 0
+    },
+    "lastfm": {
+      "lp_epsilon": 0.001,
+      "ppr_restart": 0.3,
+      "ppr_iterations": 40,
+      "fixed_lambda": 1.0,
+      "degree_beta": 3.0,
+      "beta": 3.0,
+      "gate_degree": 0
+    },
+    "grqc": {
+      "lp_epsilon": 0.001,
+      "ppr_restart": 0.5,
+      "ppr_iterations": 40,
+      "fixed_lambda": 1.0,
+      "degree_beta": 3.0,
+      "beta": 3.0,
+      "gate_degree": 0
+    }
+  },
+  "aggregation": "Mean of split-level macro metrics; sample SD across splits",
+  "tests": "Paired over the 10 splits: t-test, Wilcoxon signed-rank; Holm correction over the compared methods within each dataset x group x metric"
+}

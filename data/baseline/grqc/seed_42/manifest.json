@@ -1,0 +1,37 @@
+{
+  "dataset": "grqc",
+  "label": "SNAP ca-GrQc (co-authorship)",
+  "source_page": "https://snap.stanford.edu/data/ca-GrQc.html",
+  "source_file": "https://snap.stanford.edu/data/ca-GrQc.txt.gz",
+  "archive_bytes": 109261,
+  "archive_sha256": "a254442cdf5d684712578b630c2e0d7543518ab154ef2341cabb607572ce7230",
+  "node_ids": "relabelled to 0..n-1 in sorted original-ID order",
+  "nodes": 5241,
+  "unique_friendships": 14484,
+  "average_degree": 5.527189467658844,
+  "density": 0.0010548071503165733,
+  "split": "random",
+  "seed": 42,
+  "holdout_fraction_target": 0.2,
+  "visible_friendships": 11588,
+  "heldout_friendships": 2896,
+  "eligible_users_by_visible_degree": {
+    "1": 483,
+    "2-5": 1046,
+    "6+": 906
+  },
+  "pilot_users_by_visible_degree": {
+    "1": 100,
+    "2-5": 100,
+    "6+": 100
+  },
+  "pilot_limit_per_group": 100,
+  "pilot_users_total": 300,
+  "split_file_sha256": {
+    "users.csv": "19e6f7d270b1c2dd97a4d58a1c5d3b429b29cb24082f2025ee72a714a9cae52c",
+    "visible_edges.csv": "3cb1d658ef2dee0bfb78c5a87a68f9602af9ea9dd6d65ba4bdb5cc55e7496cdf",
+    "heldout_edges.csv": "95e65d5b4548ed615dd23c5a764f765de6da08e72b09dae63ae17c2f4721ee7f",
+    "eligible_users.csv": "a505fa9123dfa50d9b5328f62e93a831aff7ff7860ae65cf9a921ef6eb685402",
+    "pilot_users.csv": "0cc6af31f2361e7e4fab303402cea19b84983b502a4ba1a3d128677f5f3ef7fd"
+  }
+}

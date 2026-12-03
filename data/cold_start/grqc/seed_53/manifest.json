@@ -1,0 +1,29 @@
+{
+  "dataset": "grqc",
+  "label": "SNAP ca-GrQc (co-authorship)",
+  "source_page": "https://snap.stanford.edu/data/ca-GrQc.html",
+  "source_file": "https://snap.stanford.edu/data/ca-GrQc.txt.gz",
+  "archive_bytes": 109261,
+  "archive_sha256": "a254442cdf5d684712578b630c2e0d7543518ab154ef2341cabb607572ce7230",
+  "node_ids": "relabelled to 0..n-1 in sorted original-ID order",
+  "nodes": 5241,
+  "unique_friendships": 14484,
+  "average_degree": 5.527189467658844,
+  "density": 0.0010548071503165733,
+  "split": "controlled cold start",
+  "seed": 53,
+  "visible_friends_k": [
+    1,
+    2,
+    3,
+    5,
+    10
+  ],
+  "min_true_degree": 15,
+  "qualifying_users": 438,
+  "target_users": 400,
+  "protocol": "For each target and each k, the first k friends in friend_order.csv stay visible, the target's other edges are hidden, and the rest of the graph is unchanged.",
+  "split_file_sha256": {
+    "friend_order.csv": "82931c3acdd445ffb55aadc8d888af19f8d612210c5383586c3845ef8f7d37d8"
+  }
+}

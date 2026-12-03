@@ -1,0 +1,13 @@
+Command: python -B -m unittest discover -s tests -v
+
+test_groups_depend_on_visible_friend_count (test_prepare_data.PreparationTests.test_groups_depend_on_visible_friend_count) ... ok
+test_normalizes_undirected_edges (test_prepare_data.PreparationTests.test_normalizes_undirected_edges) ... ok
+test_sampling_keeps_small_groups_and_caps_large_groups (test_prepare_data.PreparationTests.test_sampling_keeps_small_groups_and_caps_large_groups) ... ok
+test_saved_facebook_split_matches_the_official_archive (test_prepare_data.PreparationTests.test_saved_facebook_split_matches_the_official_archive) ... ok
+test_saved_pilot_uses_eligible_users_and_no_answers_column (test_prepare_data.PreparationTests.test_saved_pilot_uses_eligible_users_and_no_answers_column) ... ok
+test_split_is_disjoint_complete_and_reproducible (test_prepare_data.PreparationTests.test_split_is_disjoint_complete_and_reproducible) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.321s
+
+OK

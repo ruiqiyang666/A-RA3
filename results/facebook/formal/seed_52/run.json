@@ -1,0 +1,40 @@
+{
+  "dataset": "facebook",
+  "cohort": "all",
+  "split_seed": 52,
+  "top_k": 10,
+  "methods": [
+    "common_neighbors",
+    "popularity_tiebreak",
+    "three_hop_tiebreak",
+    "adamic_adar",
+    "resource_allocation",
+    "local_path",
+    "ppr",
+    "ra3_tiebreak",
+    "ra_ra3_fixed",
+    "ra_ra3_degree",
+    "adaptive_ra3"
+  ],
+  "params": {
+    "lp_epsilon": 0.001,
+    "ppr_restart": 0.3,
+    "ppr_iterations": 40,
+    "fixed_lambda": 1.0,
+    "degree_beta": 3.0,
+    "beta": 3.0,
+    "gate_degree": 0
+  },
+  "visible_clustering": 0.49078789394406863,
+  "evaluation_users": 3642,
+  "visible_friendships": 70588,
+  "heldout_friendships": 17646,
+  "source_sha256": "125e84db872eeba443d270c70315c256b0af43a502fcfe51f50621166ad035d7",
+  "split_file_sha256": {
+    "users.csv": "4eac9b159a261849aa191ffdda8fe3dd73094ad7415f4af5066ba2b3362a797d",
+    "visible_edges.csv": "3b7717ca890d3daa99cae221002346669dc4e07ffc8675d163ac40edec246fdf",
+    "heldout_edges.csv": "d03e282862e3f4b08bf8439ee3fc231c9285b28ba6819da5c41fca4c4f4e3e99",
+    "eligible_users.csv": "8205691c619d27f4610f77008cdb083d4aa494727bbf1f415818fc030724b52c",
+    "pilot_users.csv": "e25a80d3596203e24e89d293a3474bed34cc4976e600ab6ea3645024a12ecbef"
+  }
+}

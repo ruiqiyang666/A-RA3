@@ -1,0 +1,41 @@
+{
+  "dataset": "facebook",
+  "seed": 52,
+  "targets": 400,
+  "ks": [
+    1,
+    2,
+    3,
+    5,
+    10
+  ],
+  "visible_clustering_by_k": {
+    "1": 0.5842329517648908,
+    "2": 0.5737280540400065,
+    "3": 0.5743933248918137,
+    "5": 0.567712701953662,
+    "10": 0.5581569225728586
+  },
+  "params": {
+    "lp_epsilon": 0.001,
+    "ppr_restart": 0.3,
+    "ppr_iterations": 40,
+    "fixed_lambda": 1.0,
+    "degree_beta": 3.0,
+    "beta": 3.0,
+    "gate_degree": 0
+  },
+  "methods": [
+    "common_neighbors",
+    "popularity_tiebreak",
+    "three_hop_tiebreak",
+    "adamic_adar",
+    "resource_allocation",
+    "local_path",
+    "ppr",
+    "ra3_tiebreak",
+    "ra_ra3_fixed",
+    "ra_ra3_degree",
+    "adaptive_ra3"
+  ]
+}

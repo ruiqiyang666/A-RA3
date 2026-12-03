@@ -1,0 +1,37 @@
+{
+  "dataset": "lastfm",
+  "label": "SNAP LastFM Asia (social)",
+  "source_page": "https://snap.stanford.edu/data/feather-lastfm-social.html",
+  "source_file": "https://snap.stanford.edu/data/lastfm_asia.zip",
+  "archive_bytes": 6527202,
+  "archive_sha256": "51acb78a923bb223ed6e61be88f91122fb29adca3f07beff7289cafd98601d47",
+  "node_ids": "relabelled to 0..n-1 in sorted original-ID order",
+  "nodes": 7624,
+  "unique_friendships": 27806,
+  "average_degree": 7.2943336831059815,
+  "density": 0.0009568849118596328,
+  "split": "random",
+  "seed": 59,
+  "holdout_fraction_target": 0.2,
+  "visible_friendships": 22245,
+  "heldout_friendships": 5561,
+  "eligible_users_by_visible_degree": {
+    "1": 484,
+    "2-5": 1482,
+    "6+": 2013
+  },
+  "pilot_users_by_visible_degree": {
+    "1": 100,
+    "2-5": 100,
+    "6+": 100
+  },
+  "pilot_limit_per_group": 100,
+  "pilot_users_total": 300,
+  "split_file_sha256": {
+    "users.csv": "ccd61362857d35added6704fd50273f131642195dfa0b4c60bf11056d6f52e1c",
+    "visible_edges.csv": "6488c2a4c9f2c45a703799bb34c9663d37b647cb43f678dd907b57837005b670",
+    "heldout_edges.csv": "0ea5306553c75a8d0f89e8884a4f9b39443b02ac2c7f390b0e1c11c82bab82c3",
+    "eligible_users.csv": "849f8279847fab8446dee585bb1e9ff7cb674344e14cfb21a674326e42c7f1d3",
+    "pilot_users.csv": "61722b440270feb7b53f48db40bc3c5ac1449f8fd68d18abd4fd3dcc42011b5e"
+  }
+}
